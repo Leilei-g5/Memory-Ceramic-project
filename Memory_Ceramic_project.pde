@@ -17,7 +17,7 @@ fill(232, 167, 68);
 strokeWeight(5);
 stroke(255);
 fill(77, 206, 255);
-strokeWeight(3);
+strokeWeight(5);
 stroke(255);
 ellipse(250, 380, 450, 300);
 noStroke();
@@ -42,6 +42,27 @@ rect(0, 0, 800, 230);
 fill(232, 167, 68); 
 strokeWeight(5);
 stroke(255);
-ellipse(615, 505, 400, 250);
+ellipse(613, 525, 477, 180);
 noStroke();
-rect(414, 480, 800, 600);
+rect(370, 509, 890, 600);
+strokeWeight(5);
+stroke(255);
+ellipse(28, 528, 195, 130);
+noStroke();
+rect(0, 509, 129, 160);
+
+
+//starfish 
+
+
+
+//sea turtle
+fill(152, 89, 37);
+//body
+ellipse(135, 520, 90, 100);
+//head & neck
+ellipse(145, 460, 45, 45);
+//arm
+ellipse(185, 480, 30, 75);
+
+//flower
