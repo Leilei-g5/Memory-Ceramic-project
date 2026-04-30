@@ -24,19 +24,19 @@ noStroke();
 //sea continue
 fill(77, 206, 255);
 noStroke();
-rect(0, 230, 800, 250);
+rect(0, 250, 800, 250);
 fill(36, 117, 252);
-rect(0, 230, 800, 20);
-fill(36, 153, 252); 
 rect(0, 250, 800, 20);
-fill(36, 185, 252);
+fill(36, 153, 252); 
 rect(0, 270, 800, 20);
-fill(36, 204, 252);
+fill(36, 185, 252);
 rect(0, 290, 800, 20);
+fill(36, 204, 252);
+rect(0, 310, 800, 20);
 
 //sky
 fill(126, 196, 255); 
-rect(0, 0, 800, 230);
+rect(0, 0, 800, 250);
 
 //wave 
 fill(232, 167, 68); 
@@ -90,6 +90,8 @@ triangle(690, 620, 680, 630, 700, 650);
 triangle(680, 630, 660, 650, 670, 620);
 triangle(670, 620, 640, 610, 670, 600);
 rect(670, 600, 20, 30);
+
+
 //sea turtle
 //head & neck
 fill(23, 162, 54);
@@ -104,6 +106,40 @@ ellipse(110, 540, 30, 75);
 fill(152, 89, 37);
 //body
 ellipse(139, 520, 80, 105);
+
+//rock 
+fill(143, 144, 143);
+ellipse(520, 710, 50, 20);
+ellipse(590, 480, 50, 25);
+ellipse(290, 640, 25, 50);
+
+//tilted leaf
+fill(34, 111, 34);
+pushMatrix();
+translate(15, 720);
+rotate(PI/15);
+ellipse(0, 0, 30, 170);
+popMatrix();
+//tilted leaf 
+pushMatrix();
+translate(25, 780);
+rotate(PI/8);
+ellipse(0, 0, 30, 170);
+popMatrix();
+//tilted leaf
+pushMatrix();
+translate(50, 780);
+rotate(PI/3.25);
+ellipse(0, 0, 30, 170);
+popMatrix();
+//tilted leaf 
+pushMatrix();
+translate(30, 788);
+rotate(PI/2);
+ellipse(0, 0, 30, 170);
+popMatrix();
+//leaf 
+ellipse(5, 700, 30, 200);
 
 
 //flower 1
@@ -131,7 +167,3 @@ ellipse(112, 725, 20, 15);
 ellipse(112, 733, 20, 15);
 fill(246, 255, 18);
 ellipse(121, 729, 10, 10);
-//leaf 
-fill(34, 111, 34);
-ellipse(5, 700, 30, 200);
-ellipse(15, 700, 30, 170);
